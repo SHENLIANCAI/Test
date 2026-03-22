@@ -14,6 +14,8 @@ class LSTMModel(nn.Module):
         
         self.hidden_size = hidden_size
         self.num_layers = num_layers
+        print("测试一下其他的效果")
+        print("测试")
         
         # LSTM层
         self.lstm = nn.LSTM(
@@ -51,7 +53,7 @@ class TimeSeriesDataset(Dataset):
     def __init__(self, data, seq_length):
         self.data = data
         self.seq_length = seq_length
-        
+
     def __len__(self):
         return len(self.data) - self.seq_length
     
